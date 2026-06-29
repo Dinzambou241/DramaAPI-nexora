@@ -1,0 +1,2 @@
+/api/* https://api.nexoragabon.com/api/:splat 200!
+/actuator/* https://api.nexoragabon.com/actuator/:splat 200!
